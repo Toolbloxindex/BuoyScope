@@ -1,0 +1,5 @@
+# Checks fixed before comparing positions
+
+I was given the possible interpretation and the mission list. Mission 1 velocity-only geometry showed a sharp centi-unit lattice. For all 14 missions use actual time stamps, relative neighboring slope intersections strictly inside an interval, slope jump above 0.001 and dimensionless imaginary intersection fraction below 1e-9. Require speed and phase within 1e-8 of their centi-unit grids, one angular solution only, and retain zero speed separately.
+
+Use nonoverlapping 96-interval windows from each row's time origin, approximately eight seconds. Require finite position endpoints, finite stored velocity and decoded bracketing knots with gaps at most 0.60 seconds. Also report 0.32-second coverage. Compare integrated velocities with WGS84 tangent-plane increments from latitude and longitude, using the exact elapsed time. Controls include the file as stored, division by 3.6 alone, course decoding without division, and mathematical instead of navigation angle. Keep the aggregate denominator and error distributions, no reconstructed records.
