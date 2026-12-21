@@ -1,0 +1,482 @@
+[
+  {
+    "mission": 1,
+    "name": "mission_1.nc",
+    "bytes": 15805735,
+    "sha256": "ad27acede154adcde4047d833dc0dceb61eb6bfea94f746f0c5da5a43e7222e9",
+    "rows": 8,
+    "n": 12241,
+    "offsets": {
+      "time": 9595,
+      "velocity_ew": 11100634,
+      "velocity_ns": 11884751,
+      "longitude": 900997,
+      "latitude": 116827
+    }
+  },
+  {
+    "mission": 2,
+    "name": "mission_2.nc",
+    "bytes": 2851719,
+    "sha256": "7a73c609aa45c138fafcf408f1f7bf767458f5b213df402a007cc706fa18e2da",
+    "rows": 3,
+    "n": 5761,
+    "offsets": {
+      "time": 10619,
+      "velocity_ew": 2017578,
+      "velocity_ns": 2156535,
+      "longitude": 205021,
+      "latitude": 66011
+    }
+  },
+  {
+    "mission": 3,
+    "name": "mission_3.nc",
+    "bytes": 20893031,
+    "sha256": "fa303a1faf16e17868465d427e04e14b533230a5e9e2143c572eb495be098d14",
+    "rows": 9,
+    "n": 14401,
+    "offsets": {
+      "time": 10651,
+      "velocity_ew": 14667242,
+      "velocity_ns": 15704807,
+      "longitude": 1172781,
+      "latitude": 135163
+    }
+  },
+  {
+    "mission": 4,
+    "name": "mission_4.nc",
+    "bytes": 11508935,
+    "sha256": "22843214725ea993b46b81dc4d827d66e6faa52b32754849774f14c67fd09811",
+    "rows": 9,
+    "n": 7921,
+    "offsets": {
+      "time": 9595,
+      "velocity_ew": 8082506,
+      "velocity_ns": 8653511,
+      "longitude": 653325,
+      "latitude": 82267
+    }
+  },
+  {
+    "mission": 5,
+    "name": "mission_5.nc",
+    "bytes": 5858791,
+    "sha256": "252bbf77799fdf5b7b4aea7c0f9b9e8b82b3fd3f5413f2b8a32c840c164960b8",
+    "rows": 5,
+    "n": 7201,
+    "offsets": {
+      "time": 10651,
+      "velocity_ew": 4125994,
+      "velocity_ns": 4414727,
+      "longitude": 366349,
+      "latitude": 77563
+    }
+  },
+  {
+    "mission": 8,
+    "name": "mission_8.nc",
+    "bytes": 14635505,
+    "sha256": "56db831ef81579dfb9c5ca2d4370316362bb8d1c5ab05e4ebbf0260c39fdd9a2",
+    "rows": 9,
+    "n": 10081,
+    "offsets": {
+      "time": 8485,
+      "velocity_ew": 10275956,
+      "velocity_ns": 11002481,
+      "longitude": 825015,
+      "latitude": 98437
+    }
+  },
+  {
+    "mission": 9,
+    "name": "mission_9.nc",
+    "bytes": 2400145,
+    "sha256": "683283930aab58844019d564988b0b76ac0bc63564fa085db075901c3ef48721",
+    "rows": 2,
+    "n": 7201,
+    "offsets": {
+      "time": 8485,
+      "velocity_ew": 1704292,
+      "velocity_ns": 1820201,
+      "longitude": 191359,
+      "latitude": 75397
+    }
+  },
+  {
+    "mission": 10,
+    "name": "mission_10.nc",
+    "bytes": 13855826,
+    "sha256": "90bcdf412791af4447acb1cfc28139afd772b0fee82ca563b18988d6c1465b4a",
+    "rows": 5,
+    "n": 17101,
+    "offsets": {
+      "time": 8486,
+      "velocity_ew": 9747029,
+      "velocity_ns": 10431762,
+      "longitude": 839384,
+      "latitude": 154598
+    }
+  },
+  {
+    "mission": 11,
+    "name": "mission_11.nc",
+    "bytes": 6312936,
+    "sha256": "ef9b0c887a0973867c45ec153d993c2cf55ce7b842d8c8bab8c3e2c7d3d8cdd1",
+    "rows": 6,
+    "n": 6481,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 4441851,
+      "velocity_ns": 4753632,
+      "longitude": 382582,
+      "latitude": 70748
+    }
+  },
+  {
+    "mission": 12,
+    "name": "mission_12.nc",
+    "bytes": 28700776,
+    "sha256": "bdf9af944db942ecc3206fac7824e72a86d86a4fa3d17076102700802e3d70a5",
+    "rows": 16,
+    "n": 11161,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 20124571,
+      "velocity_ns": 21553872,
+      "longitude": 1537542,
+      "latitude": 108188
+    }
+  },
+  {
+    "mission": 13,
+    "name": "mission_13.nc",
+    "bytes": 39815186,
+    "sha256": "b40599292e13f69bace6c6bd1b6930fb4ff92effaa00f437161e04fff79ea38a",
+    "rows": 17,
+    "n": 14581,
+    "offsets": {
+      "time": 8486,
+      "velocity_ew": 27912533,
+      "velocity_ns": 29896242,
+      "longitude": 2118200,
+      "latitude": 134438
+    }
+  },
+  {
+    "mission": 14,
+    "name": "mission_14.nc",
+    "bytes": 26851816,
+    "sha256": "1e73bb24145636976b6beba394501630cbad0e1c07cf378551d9555adb5a3be7",
+    "rows": 16,
+    "n": 10441,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 18828571,
+      "velocity_ns": 20165712,
+      "longitude": 1439622,
+      "latitude": 102428
+    }
+  },
+  {
+    "mission": 15,
+    "name": "mission_15.nc",
+    "bytes": 43708776,
+    "sha256": "2a5e4ceaa64b6991f78d9b6cd98bf0a5ee632890b6a78aee137eb1344f2c4ed1",
+    "rows": 18,
+    "n": 15121,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 30639675,
+      "velocity_ns": 32817792,
+      "longitude": 2318038,
+      "latitude": 139868
+    }
+  },
+  {
+    "mission": 16,
+    "name": "mission_16.nc",
+    "bytes": 47226472,
+    "sha256": "de22208784466298ef1baeb8e3a85ad6568c48eb340dcb724bb5e15ad1621821",
+    "rows": 19,
+    "n": 15481,
+    "offsets": {
+      "time": 10652,
+      "velocity_ew": 33103243,
+      "velocity_ns": 35457048,
+      "longitude": 2497662,
+      "latitude": 143804
+    }
+  },
+  {
+    "mission": 28,
+    "name": "mission_28.nc",
+    "bytes": 34619752,
+    "sha256": "6dd4041b631cba8754d57e7a16fc5efcc836412f6139967e7068add7a864e509",
+    "rows": 13,
+    "n": 16561,
+    "offsets": {
+      "time": 10652,
+      "velocity_ew": 24281131,
+      "velocity_ns": 26004168,
+      "longitude": 1875534,
+      "latitude": 152444
+    }
+  },
+  {
+    "mission": 29,
+    "name": "mission_29.nc",
+    "bytes": 13979458,
+    "sha256": "52737edcfb55bd3b7e74e860c49329906dd18abb03c9b0b12a04df1389585a00",
+    "rows": 6,
+    "n": 14401,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 9827413,
+      "velocity_ns": 10519354,
+      "longitude": 826102,
+      "latitude": 134108
+    }
+  },
+  {
+    "mission": 30,
+    "name": "mission_30.nc",
+    "bytes": 29175656,
+    "sha256": "05b730a6981c0fe645aa9fcdf72c3815a278afe897b69ff5a5ce942d38e0f141",
+    "rows": 14,
+    "n": 12961,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 20461307,
+      "velocity_ns": 21913632,
+      "longitude": 1574966,
+      "latitude": 122588
+    }
+  },
+  {
+    "mission": 31,
+    "name": "mission_31.nc",
+    "bytes": 26773256,
+    "sha256": "469812eedf18f79807090e8f47f930bde59b1f96cbd737b77a3bed28750b387e",
+    "rows": 11,
+    "n": 15121,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 18784811,
+      "velocity_ns": 20116152,
+      "longitude": 1471262,
+      "latitude": 139868
+    }
+  },
+  {
+    "mission": 32,
+    "name": "mission_32.nc",
+    "bytes": 8974216,
+    "sha256": "f73a266e2e917ad6f7f676b18140c5d12af33f6cad9bfc38160e83c7d71dfcf6",
+    "rows": 7,
+    "n": 7921,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 6308203,
+      "velocity_ns": 6752472,
+      "longitude": 526590,
+      "latitude": 82268
+    }
+  },
+  {
+    "mission": 33,
+    "name": "mission_33.nc",
+    "bytes": 20370658,
+    "sha256": "9fbc2bc911fa792647d8c37281b69d7c2328b5b97ca580c95cb1c601d3b31fed",
+    "rows": 9,
+    "n": 14041,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 14300389,
+      "velocity_ns": 15312034,
+      "longitude": 1142926,
+      "latitude": 131228
+    }
+  },
+  {
+    "mission": 34,
+    "name": "mission_34.nc",
+    "bytes": 1853896,
+    "sha256": "83c8f4013c5ab458eaebdbbb075adfefb3ca51c27fc496d43dbd9e192347dafd",
+    "rows": 1,
+    "n": 10801,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 1330891,
+      "velocity_ns": 1417992,
+      "longitude": 192462,
+      "latitude": 105308
+    }
+  },
+  {
+    "mission": 35,
+    "name": "mission_35.nc",
+    "bytes": 4763912,
+    "sha256": "cb292943a7c1ccf9934248bc85a75245e1deaa5860e9cac969fd33d99265d51e",
+    "rows": 2,
+    "n": 14401,
+    "offsets": {
+      "time": 10652,
+      "velocity_ew": 3376859,
+      "velocity_ns": 3607968,
+      "longitude": 366326,
+      "latitude": 135164
+    }
+  },
+  {
+    "mission": 36,
+    "name": "mission_36.nc",
+    "bytes": 15806792,
+    "sha256": "7cc159ec1363270687bed5d3e899b0ea099bf9182aa5a37004d757a123b53d51",
+    "rows": 8,
+    "n": 12241,
+    "offsets": {
+      "time": 10652,
+      "velocity_ew": 11101691,
+      "velocity_ns": 11885808,
+      "longitude": 902054,
+      "latitude": 117884
+    }
+  },
+  {
+    "mission": 37,
+    "name": "mission_37.nc",
+    "bytes": 4115592,
+    "sha256": "6f4be0152815c8c7366a072f5f2461a65a4347a6acb41ec501588cf60b0c8318",
+    "rows": 5,
+    "n": 5041,
+    "offsets": {
+      "time": 12732,
+      "velocity_ew": 2901195,
+      "velocity_ns": 3103528,
+      "longitude": 264750,
+      "latitude": 62364
+    }
+  },
+  {
+    "mission": 38,
+    "name": "mission_38.nc",
+    "bytes": 51838632,
+    "sha256": "3bbd771f6a23e1b21788e45b1c6f5ad15b3e9af8a5dd24f5f0a74b6f446ce7eb",
+    "rows": 14,
+    "n": 23041,
+    "offsets": {
+      "time": 12732,
+      "velocity_ew": 36350523,
+      "velocity_ns": 38931808,
+      "longitude": 2787702,
+      "latitude": 206364
+    }
+  },
+  {
+    "mission": 39,
+    "name": "mission_39.nc",
+    "bytes": 24321032,
+    "sha256": "09ac7400556ced9ccc28633f79080fce08bcf038ee275e23477b8cf278f44cc8",
+    "rows": 14,
+    "n": 10801,
+    "offsets": {
+      "time": 10652,
+      "velocity_ew": 17058203,
+      "velocity_ns": 18268608,
+      "longitude": 1316822,
+      "latitude": 106364
+    }
+  },
+  {
+    "mission": 40,
+    "name": "mission_40.nc",
+    "bytes": 41721352,
+    "sha256": "e631142da434d11e9442d86517e17bcb869126881f3d3e961210025807ae7bb9",
+    "rows": 10,
+    "n": 25921,
+    "offsets": {
+      "time": 10652,
+      "velocity_ew": 29274715,
+      "velocity_ns": 31349088,
+      "longitude": 2301750,
+      "latitude": 227324
+    }
+  },
+  {
+    "mission": 41,
+    "name": "mission_41.nc",
+    "bytes": 2324712,
+    "sha256": "01b4d8c1c62a06d07715a0fda5ab692ac37075db8d0e0a45ddc506f7c5fe7848",
+    "rows": 3,
+    "n": 4681,
+    "offsets": {
+      "time": 10652,
+      "velocity_ew": 1646091,
+      "velocity_ns": 1759128,
+      "longitude": 170494,
+      "latitude": 57404
+    }
+  },
+  {
+    "mission": 42,
+    "name": "mission_42.nc",
+    "bytes": 47870632,
+    "sha256": "19ea4a19af8fdc4f019401892d18fb7215a0299644e029f43cd1d7e218384ba8",
+    "rows": 18,
+    "n": 16561,
+    "offsets": {
+      "time": 12732,
+      "velocity_ew": 33557371,
+      "velocity_ns": 35942848,
+      "longitude": 2540054,
+      "latitude": 154524
+    }
+  },
+  {
+    "mission": 43,
+    "name": "mission_43.nc",
+    "bytes": 63102152,
+    "sha256": "b468c791337bc14143ba6921ff384003ada212faedf412d477fd9744a1c3ea3c",
+    "rows": 8,
+    "n": 48961,
+    "offsets": {
+      "time": 10652,
+      "velocity_ew": 44296571,
+      "velocity_ns": 47430768,
+      "longitude": 3545894,
+      "latitude": 411644
+    }
+  },
+  {
+    "mission": 44,
+    "name": "mission_44.nc",
+    "bytes": 58672456,
+    "sha256": "922ac7afa2c841d90b9654a684fc3889b18ad5040b417c853601a473c5e1db66",
+    "rows": 13,
+    "n": 28081,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 41145355,
+      "velocity_ns": 44066472,
+      "longitude": 3164718,
+      "latitude": 243548
+    }
+  },
+  {
+    "mission": 45,
+    "name": "mission_45.nc",
+    "bytes": 22701416,
+    "sha256": "1d087401cb845e10f613ccb5fc6ccf0ec3ee412ae227e23390d61c152a5d499b",
+    "rows": 14,
+    "n": 10081,
+    "offsets": {
+      "time": 9596,
+      "velocity_ew": 15922427,
+      "velocity_ns": 17052192,
+      "longitude": 1229366,
+      "latitude": 99548
+    }
+  }
+]

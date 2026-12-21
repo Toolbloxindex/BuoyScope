@@ -1,0 +1,96 @@
+{
+  "items": [
+    {
+      "forecast": "54eecb8dba309832cd88d4b790cf3f52010c04ebb18158ffe75b08411056b3a8",
+      "mission": 28,
+      "source": "6dd4041b631cba8754d57e7a16fc5efcc836412f6139967e7068add7a864e509"
+    },
+    {
+      "forecast": "4a36913785c98395bdf6f8fe917fbe7790ff580a1c9d3761c79b5ea72ef5edad",
+      "mission": 29,
+      "source": "52737edcfb55bd3b7e74e860c49329906dd18abb03c9b0b12a04df1389585a00"
+    },
+    {
+      "forecast": "a158dc1795ae896f6930f7ba509473d79caeab1a4138a2ea693cdc197f708865",
+      "mission": 30,
+      "source": "05b730a6981c0fe645aa9fcdf72c3815a278afe897b69ff5a5ce942d38e0f141"
+    },
+    {
+      "forecast": "f56055acd726285610535f799df8b3281c3dc860ec7daecdd17496d956ba6d55",
+      "mission": 31,
+      "source": "469812eedf18f79807090e8f47f930bde59b1f96cbd737b77a3bed28750b387e"
+    },
+    {
+      "forecast": "67d6fe3b6c51714144f151b8c01db2828593ce5e66e370298968269be510f34c",
+      "mission": 32,
+      "source": "f73a266e2e917ad6f7f676b18140c5d12af33f6cad9bfc38160e83c7d71dfcf6"
+    },
+    {
+      "forecast": "6bfc3e27e01c7e36dcd74dca14fab4328ece52d99542a7de47e87f25d9d69d80",
+      "mission": 33,
+      "source": "9fbc2bc911fa792647d8c37281b69d7c2328b5b97ca580c95cb1c601d3b31fed"
+    },
+    {
+      "forecast": "eea8237c218a172d8870fb51e043f7915be4b694736c4481a2f12ee25cd1badf",
+      "mission": 34,
+      "source": "83c8f4013c5ab458eaebdbbb075adfefb3ca51c27fc496d43dbd9e192347dafd"
+    },
+    {
+      "forecast": "5b375e6198a9fd779892414b0460aacf9f93ac15837e1c6d2f9a691f99f1a6e0",
+      "mission": 35,
+      "source": "cb292943a7c1ccf9934248bc85a75245e1deaa5860e9cac969fd33d99265d51e"
+    },
+    {
+      "forecast": "fef022c46d979d4ff58d65f5b72dfab0052763c12863cb80d967059be06d5a55",
+      "mission": 36,
+      "source": "7cc159ec1363270687bed5d3e899b0ea099bf9182aa5a37004d757a123b53d51"
+    },
+    {
+      "forecast": "35e4e1eb25b350e4b2b485b15a7101be8dce16a84ce6ac27f65451f6d4b4f753",
+      "mission": 37,
+      "source": "6f4be0152815c8c7366a072f5f2461a65a4347a6acb41ec501588cf60b0c8318"
+    },
+    {
+      "forecast": "b86eaa6670b26cc629c19984e09ee917c7910084e9f8a8250779781bd926d919",
+      "mission": 38,
+      "source": "3bbd771f6a23e1b21788e45b1c6f5ad15b3e9af8a5dd24f5f0a74b6f446ce7eb"
+    },
+    {
+      "forecast": "24a6113c59f9a18afa772f6cdf89ffd75a66f2eaba48ded251ef1cc0935d9332",
+      "mission": 39,
+      "source": "09ac7400556ced9ccc28633f79080fce08bcf038ee275e23477b8cf278f44cc8"
+    },
+    {
+      "forecast": "c439fbc7efe428b510c8182ffd91792ce312d9d88b64da4f25baf8aee34916d3",
+      "mission": 40,
+      "source": "e631142da434d11e9442d86517e17bcb869126881f3d3e961210025807ae7bb9"
+    },
+    {
+      "forecast": "f4aee3493fb5b29153b170537bb63dbf2332eafa5f1641b3ff462c544026a63b",
+      "mission": 41,
+      "source": "01b4d8c1c62a06d07715a0fda5ab692ac37075db8d0e0a45ddc506f7c5fe7848"
+    },
+    {
+      "forecast": "292f7b80649d4b1eac67ad3d6701d34210aea492f4c869e1d2e43e9f0daa912c",
+      "mission": 42,
+      "source": "19ea4a19af8fdc4f019401892d18fb7215a0299644e029f43cd1d7e218384ba8"
+    },
+    {
+      "forecast": "488408c0ff4b6001a4ad221045859860972bdb0efee71daccc8b3034b1d8aa78",
+      "mission": 43,
+      "source": "b468c791337bc14143ba6921ff384003ada212faedf412d477fd9744a1c3ea3c"
+    },
+    {
+      "forecast": "a8b508074635e8eaac7cbe22116287f4874d336581736deea5481b78b4fc32d3",
+      "mission": 44,
+      "source": "922ac7afa2c841d90b9654a684fc3889b18ad5040b417c853601a473c5e1db66"
+    },
+    {
+      "forecast": "1f73c7ecfdc355db36b6fdb619d676936f8c78fffc97a37b477b306e7abfd4f2",
+      "mission": 45,
+      "source": "1d087401cb845e10f613ccb5fc6ccf0ec3ee412ae227e23390d61c152a5d499b"
+    }
+  ],
+  "lock": "431564581b8d37932d338958b18513bdfd34d08d61ba1146ae4d10f0bf9d2aa7",
+  "utc": "2026-12-21T07:34:19+00:00"
+}
