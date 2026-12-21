@@ -1,45 +1,67 @@
 # BuoyScope
 
-Can two velocity components preserve a GPS course even if the course convention was misread before interpolation?
+**Recover a buoy’s course and speed from two resampled velocity components.** Open a local DUNEX file to compare the published and recovered paths against movement measured by GPS. The decoder uses only time and two velocity fields. Positions are withheld until scoring.
 
-**Development study.** Across 14 coastal deployments, a decoder using only two published velocity fields reduced mean squared error in eight-second displacement by **79.3%**. The comparison covers **64.5%** of eligible intervals. The reference is position from the same GPS. The result is a consistency check on one archive. A new deployment study is pending.
+[Offline viewer](BuoyScope.html) · [Six-page research note](note/BuoyScope.pdf) · [Protocol](vectors/design.md) · [All mission results](vectors/confirmation.json) · [Reproduction guide](REPRODUCE.md)
 
-| Estimate | Mean squared error at 2 s (m²) | At 8 s (m²) |
-| --- | ---: | ---: |
-| Published vectors, using indicated units | 5.081 | 34.860 |
-| Convert km/h to m/s | 2.539 | 24.516 |
-| Affine transformation fitted to all displacements | 1.994 | 18.667 |
-| Separate affine transformation fitted per mission | 1.559 | 11.525 |
-| Decode each recoverable course before interpolation | **0.898** | **7.229** |
+> On 18 previously unused missions across six dates, decoding lowered eight-second displacement MSE by **82.0%** against the published values and **39.4%** against a separate affine correction fitted to the reference positions of each mission. Both comparisons improved on all 18 missions. Estimates covered **92.7%** of eligible intervals.
 
-Each row uses the same intervals with the same position endpoints. Average over windows within mission, then give missions equal weight. The fitted comparisons deliberately see the evaluation positions. See [measurements](vectors/development.json), [locked question](vectors/plan.lock.json) and [sampling plan](ALLOCATION.md).
+![Measured displacement errors by date on all 18 new missions](note/six-dates.svg)
 
-## Reproduce
+## Try it locally
 
-Use Python 3.12 in a clean virtual environment.
+1. Download [BuoyScope.html](BuoyScope.html) with the GitHub download button. Open the saved file in a current desktop browser. It contains the results and a synthetic example. There are no remote scripts, fonts or file uploads.
+2. Select **How it works**. Turn the course dial, then change the sampling phase to see how a corner can survive interpolation.
+3. For a real trace, download [mission 41](https://zenodo.org/records/7757991/files/mission_41.nc?download=1) (2.3 MB) from the [Zenodo archive](https://doi.org/10.5281/zenodo.7757991). Select **Inspect a file**, open the original and choose a trajectory. Compare positions, the published convention and the recovered path. Try **Largest remaining error**.
+4. Save the current row as a CSV or run the Python exporter for a whole file. A zero in `use_to_next` means interpolation must stop at that vertex.
 
-```sh
+The viewer recognizes unmodified releases of missions 1–5, 8–16 and 28–45. It checks the complete SHA-256 digest before reading any scientific field. The binary offsets are specific to those 32 files. A browser without local Web Crypto support cannot verify them. Use the Python reader in that case.
+
+## Export a local estimate
+
+With Python 3.12 in a clean virtual environment, run from the project root. Supply the original file from the data archive.
+
+~~~sh
 python -m pip install -r requirements.txt
-python -B vectors/synthetic.py
-python -B data.py train
-python -B vectors/pilot.py --check
-```
+python -B verify.py
+python -B recover.py mission_41.nc
+python -B recover.py mission_41.nc --out candidate_41.nc
+~~~
 
-The first data command downloads 280,425,649 bytes into a local cache and verifies the archive checksums. The last line recomputes the numbers for all 14 development missions. The synthetic test works offline. The project keeps the source records unchanged.
+The last command writes a **new NetCDF companion** with inferred vertices, east and north estimates and connection flags. It refuses to overwrite an existing file, reopens and checks the output, and leaves the input unchanged. The estimates are for scholarly analysis only. [Field definitions and failure modes](REPRODUCE.md#using-the-companion).
 
-## Why this might be possible
+## Why a reconstruction is possible
 
-The [DUNEX data paper](https://doi.org/10.5194/essd-15-5135-2023) describes the deployment and processing. The [VTG fields](https://www.gpsd.io/NMEA.html#_vtg_track_made_good_and_ground_speed) include a true course in degrees and speed in km/h. The [parser](https://github.com/Knio/pynmea2/blob/1.18.0/pynmea2/types/talker.py) reads both as floats. A [public processing routine](https://github.com/SASlabgroup/DUNEXMainExp/blob/7f180077f0e8818a0e9d364cae0f28034226e669/tools/buildIndividualMissionNC.py#L291-L298) uses that course directly in cosine and sine, and multiplies by the speed in km/h. The [export routine](https://github.com/SASlabgroup/DUNEXMainExp/blob/7f180077f0e8818a0e9d364cae0f28034226e669/tools/build_final_nc.py#L375-L409) labels east and north velocities in m/s. The lineage of the exact archived bytes is unverified. These sources motivate a testable hypothesis.
+The [released processing program](https://github.com/SASlabgroup/DUNEXMainExp/blob/7f180077f0e8818a0e9d364cae0f28034226e669/tools/buildIndividualMissionNC.py#L291-L298) uses a GPS course directly in sine and cosine and a speed reported in km/h. A [VTG course](https://www.gpsd.io/NMEA.html#_vtg_track_made_good_and_ground_speed) is a bearing in degrees clockwise from north. The [file writer](https://github.com/SASlabgroup/DUNEXMainExp/blob/7f180077f0e8818a0e9d364cae0f28034226e669/tools/build_final_nc.py#L375-L409) labels the components east and north in m/s. The same calculation appears in the [deposited version 1.0](https://doi.org/10.5281/zenodo.10198469). This motivates a hypothesis about the numeric convention. The exact build history is unverified.
 
-In a plot of one velocity component against the other, interpolation draws straight lines. Extend the lines on both sides of a turn until they meet. Even when the 12 Hz grid misses a corner, the intersection can expose the two original numbers. Check whether their magnitude is within 10⁻⁸ of a centesimal speed and their angle within 5 × 10⁻⁸ radians of a course on the unusual numerical grid.
+When two components are linearly resampled, their values trace straight segments. A change of slope can reveal the original reading between samples. If the reported angle was used as radians, the 36,001 possible readings from 0.00 to 360.00 degrees have well-separated directions under that convention. A sufficiently precise corner can identify a candidate. Convert that course and speed, then interpolate again only where the raw samples are reproduced.
 
-The 36,000 possible hundredths of a degree from 0 to 359.99 produce distinct angles under this convention. The closest two are about 7.676 × 10⁻⁵ radians apart. A hit therefore picks at most one course. Interpret that value in degrees clockwise from north, convert the speed, and interpolate again. No positions or other sensors enter the decoder. [Details in code](vectors/decode.py).
+On the six later dates, **568,367** positive-speed vertices matched both grids. A conventional centidegree grid yielded 34 matches. An offset by 0.01 radians still gave 568,366 matches. This is why the grid alone cannot establish the course origin. The [methods and controls](note/BuoyScope.pdf) show the ambiguity.
 
-## Boundaries
+## What held up
 
-* There are 378,774 accepted vertices, 228 matches under a conventional heading grid and zero under a rotated control. No raw receiver log is available here to establish exact recovery of each reading.
-* Slow or constant motion, parallel segments, missing samples, rounding, prior filtering and timing irregularities can defeat recovery. The pilot loses 35.5% of otherwise testable eight-second windows. Time offsets were never fitted against the displacement reference.
-* These 14 deployments span four dates with repeated instruments. The overlapping windows are dependent. Effects on any published scientific conclusion have not been established.
-* No navigation, warning or operational use. Use for scholarly analysis only. Review the [original conditions and credits](ALLOCATION.md#source-and-acknowledgement).
+| Fixed comparison | Eight-second MSE, m² | Mean skill |
+| --- | ---: | ---: |
+| Published values with indicated units | 40.746 | −0.970 |
+| Divide by 3.6 alone | 24.296 | −0.077 |
+| No motion | 22.836 | 0.000 |
+| Fitted per mission, including offset | 12.084 | 0.415 |
+| Recovered course and speed | **7.327** | **0.680** |
 
-Data credit to E. J. Rainville, J. Thomson, M. Moulton and M. Derakhti, [DUNEX October 2021](https://doi.org/10.5281/zenodo.7757991), with support from the **U.S. Coastal Research Program (USCRP)** and the Field Research Facility at Duck, NC. This repository distributes original analysis code and summary statistics. It contains no measured or recovered trajectories.
+All methods see the same 16,994 scored windows out of 18,327 eligible. Skill is one minus squared vector error divided by observed displacement energy. Each mission has equal weight regardless of length. The two reported gains are computed from the means of mission MSEs. They are distinct from the mean skills.
+
+* Restricting supported gaps to 0.32 s retained 85.7% of eligible windows with an 80.8% reduction versus published values. Leaving out one date at a time gave 81.1–83.5% in an [additional sensitivity analysis](vectors/sensitivity.json).
+* The [independent development implementation](vectors/review/REPORT.md) enumerated angle wraps. The [browser engine](viewer/engine.js) separately reproduces every confirmation mission’s interval counts and errors. The source ships [numerical tests](viewer/test_engine.js) and [interface logic tests](viewer/test_app.js). Live browser rendering has not been visually verified.
+* A [separate machine learning pilot](height/design.md) using only positions to reconstruct a vertical wave product was stopped. The network beat a linear model on all seven new-date missions, but scored 0.218 versus a required 0.350. Its 0.033 advantage fell below 0.050. [Complete results](height/metrics.json).
+
+## Limits
+
+**Internal consistency is the result.** The position reference and estimated course can share receiver errors. The horizontal inertial channel did not provide convincing independent validation in development. There are no raw receiver logs here. This study establishes neither an instrument fault nor an effect on an existing scientific conclusion.
+
+The weakest coverage was **335 of 780 windows** in mission 43. The median fitted speed multiplier was 1.062 and fitted rotation was −2.59°. Neither adjustment was applied. Repeated devices, one beach and six dates constrain generalization. Keep missing intervals missing. **Unsuitable for navigation or safety decisions.**
+
+## Sources and credit
+
+E. J. Rainville, J. Thomson, M. Moulton and M. Derakhti, [DUNEX October 2021](https://doi.org/10.5194/essd-15-5135-2023), Duck, North Carolina. The data were collected with support from the **U.S. Coastal Research Program (USCRP)** and the U.S. Army Engineer Research and Development Center’s Field Research Facility. The [Zenodo originals](https://doi.org/10.5281/zenodo.7757991) used here match [Dryad v2](https://doi.org/10.5061/dryad.hx3ffbgk0) in filename, size and SHA-256.
+
+Respect the [archive conditions](https://zenodo.org/records/7757991/files/README.md) for scholarly use, attribution and permission before commercial use or reproduction. No original or reconstructed measurement arrays are distributed here.

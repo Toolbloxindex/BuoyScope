@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="437" viewBox="0 0 1000 437" role="img" aria-labelledby="title desc">
+<title id="title">Eight-second displacement error on six new dates</title>
+<desc id="desc">The recovered velocities have smaller average squared displacement error than both the released components and a correction fitted separately for each deployment, on every date.</desc>
+<rect x="1" y="1" width="998" height="435" rx="19" fill="#f3f6f1" stroke="#cfdfd8"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="32" y="43" text-anchor="start" font-size="29" fill="#15373c" font-weight="700">Displacement error fell on all six dates</text>
+<text x="32" y="73" text-anchor="start" font-size="16" fill="#506e7b" font-weight="500">Mean squared error in m²   /   Equal weight per mission   /   Lower is better</text>
+<circle cx="39" cy="107" r="6.3" fill="#00786c" stroke="white" stroke-width="1.6"/>
+<text x="54" y="113" text-anchor="start" font-size="16" fill="#00786c" font-weight="650">Recovered</text>
+<rect x="199.2" y="101.2" width="11.6" height="11.6" rx="1" fill="#506e7b" stroke="white" stroke-width="1"/>
+<text x="220" y="113" text-anchor="start" font-size="16" fill="#506e7b" font-weight="650">Fitted per mission</text>
+<path d="M417 99.5l7 7.5 -7 7.5 -7 -7.5z" fill="#bb482b" stroke="white" stroke-width="1"/>
+<text x="432" y="113" text-anchor="start" font-size="16" fill="#bb482b" font-weight="650">Published</text>
+<text x="718" y="154" text-anchor="end" font-size="14" fill="#00786c" font-weight="700">Recovered</text>
+<text x="815" y="154" text-anchor="end" font-size="14" fill="#506e7b" font-weight="700">Fitted</text>
+<text x="928" y="154" text-anchor="end" font-size="14" fill="#bb482b" font-weight="700">Published</text>
+<path d="M132.0 168L132.0 383" stroke="#cfdfd8" stroke-width="1"/>
+<text x="132.0" y="154" text-anchor="middle" font-size="13" fill="#506e7b" font-weight="500">0</text>
+<path d="M224.4 168L224.4 383" stroke="#cfdfd8" stroke-width="1"/>
+<text x="224.4" y="154" text-anchor="middle" font-size="13" fill="#506e7b" font-weight="500">20</text>
+<path d="M316.8 168L316.8 383" stroke="#cfdfd8" stroke-width="1"/>
+<text x="316.8" y="154" text-anchor="middle" font-size="13" fill="#506e7b" font-weight="500">40</text>
+<path d="M409.2 168L409.2 383" stroke="#cfdfd8" stroke-width="1"/>
+<text x="409.2" y="154" text-anchor="middle" font-size="13" fill="#506e7b" font-weight="500">60</text>
+<path d="M501.6 168L501.6 383" stroke="#cfdfd8" stroke-width="1"/>
+<text x="501.6" y="154" text-anchor="middle" font-size="13" fill="#506e7b" font-weight="500">80</text>
+<path d="M594.0 168L594.0 383" stroke="#cfdfd8" stroke-width="1"/>
+<text x="594.0" y="154" text-anchor="middle" font-size="13" fill="#506e7b" font-weight="500">100</text>
+<text x="33" y="194" text-anchor="start" font-size="16" fill="#15373c" font-weight="620">Oct 12</text>
+<path d="M155.941 189L296.678 189" stroke="#a4b9b4" stroke-width="2"/>
+<path d="M296.678 181.5l7 7.5 -7 7.5 -7 -7.5z" fill="#bb482b" stroke="white" stroke-width="1"/>
+<text x="928" y="194" text-anchor="end" font-size="16" fill="#bb482b" font-weight="520">35.64</text>
+<rect x="175.23299999999998" y="188.7" width="11.6" height="11.6" rx="1" fill="#506e7b" stroke="white" stroke-width="1"/>
+<text x="815" y="194" text-anchor="end" font-size="16" fill="#506e7b" font-weight="520">10.61</text>
+<circle cx="155.941" cy="183.5" r="6.3" fill="#00786c" stroke="white" stroke-width="1.6"/>
+<text x="718" y="194" text-anchor="end" font-size="16" fill="#00786c" font-weight="630">5.18</text>
+<text x="33" y="229" text-anchor="start" font-size="16" fill="#15373c" font-weight="620">Oct 13</text>
+<path d="M160.221 224L295.101 224" stroke="#a4b9b4" stroke-width="2"/>
+<path d="M295.101 216.5l7 7.5 -7 7.5 -7 -7.5z" fill="#bb482b" stroke="white" stroke-width="1"/>
+<text x="928" y="229" text-anchor="end" font-size="16" fill="#bb482b" font-weight="520">35.30</text>
+<rect x="174.428" y="223.7" width="11.6" height="11.6" rx="1" fill="#506e7b" stroke="white" stroke-width="1"/>
+<text x="815" y="229" text-anchor="end" font-size="16" fill="#506e7b" font-weight="520">10.44</text>
+<circle cx="160.221" cy="218.5" r="6.3" fill="#00786c" stroke="white" stroke-width="1.6"/>
+<text x="718" y="229" text-anchor="end" font-size="16" fill="#00786c" font-weight="630">6.11</text>
+<text x="33" y="264" text-anchor="start" font-size="16" fill="#15373c" font-weight="620">Oct 14</text>
+<path d="M168.323 259L302.107 259" stroke="#a4b9b4" stroke-width="2"/>
+<path d="M302.107 251.5l7 7.5 -7 7.5 -7 -7.5z" fill="#bb482b" stroke="white" stroke-width="1"/>
+<text x="928" y="264" text-anchor="end" font-size="16" fill="#bb482b" font-weight="520">36.82</text>
+<rect x="184.683" y="258.7" width="11.6" height="11.6" rx="1" fill="#506e7b" stroke="white" stroke-width="1"/>
+<text x="815" y="264" text-anchor="end" font-size="16" fill="#506e7b" font-weight="520">12.66</text>
+<circle cx="168.323" cy="253.5" r="6.3" fill="#00786c" stroke="white" stroke-width="1.6"/>
+<text x="718" y="264" text-anchor="end" font-size="16" fill="#00786c" font-weight="630">7.86</text>
+<text x="33" y="299" text-anchor="start" font-size="16" fill="#15373c" font-weight="620">Oct 15</text>
+<path d="M145.144 294L202.332 294" stroke="#a4b9b4" stroke-width="2"/>
+<path d="M202.332 286.5l7 7.5 -7 7.5 -7 -7.5z" fill="#bb482b" stroke="white" stroke-width="1"/>
+<text x="928" y="299" text-anchor="end" font-size="16" fill="#bb482b" font-weight="520">15.22</text>
+<rect x="166.39" y="293.7" width="11.6" height="11.6" rx="1" fill="#506e7b" stroke="white" stroke-width="1"/>
+<text x="815" y="299" text-anchor="end" font-size="16" fill="#506e7b" font-weight="520">8.70</text>
+<circle cx="145.144" cy="288.5" r="6.3" fill="#00786c" stroke="white" stroke-width="1.6"/>
+<text x="718" y="299" text-anchor="end" font-size="16" fill="#00786c" font-weight="630">2.85</text>
+<text x="33" y="334" text-anchor="start" font-size="16" fill="#15373c" font-weight="620">Oct 17</text>
+<path d="M201.789 329L556.296 329" stroke="#a4b9b4" stroke-width="2"/>
+<path d="M556.296 321.5l7 7.5 -7 7.5 -7 -7.5z" fill="#bb482b" stroke="white" stroke-width="1"/>
+<text x="928" y="334" text-anchor="end" font-size="16" fill="#bb482b" font-weight="520">91.84</text>
+<rect x="224.81199999999998" y="328.7" width="11.6" height="11.6" rx="1" fill="#506e7b" stroke="white" stroke-width="1"/>
+<text x="815" y="334" text-anchor="end" font-size="16" fill="#506e7b" font-weight="520">21.34</text>
+<circle cx="201.789" cy="323.5" r="6.3" fill="#00786c" stroke="white" stroke-width="1.6"/>
+<text x="718" y="334" text-anchor="end" font-size="16" fill="#00786c" font-weight="630">15.11</text>
+<text x="33" y="369" text-anchor="start" font-size="16" fill="#15373c" font-weight="620">Oct 18</text>
+<path d="M141.458 364L200.591 364" stroke="#a4b9b4" stroke-width="2"/>
+<path d="M200.591 356.5l7 7.5 -7 7.5 -7 -7.5z" fill="#bb482b" stroke="white" stroke-width="1"/>
+<text x="928" y="369" text-anchor="end" font-size="16" fill="#bb482b" font-weight="520">14.85</text>
+<rect x="144.13" y="363.7" width="11.6" height="11.6" rx="1" fill="#506e7b" stroke="white" stroke-width="1"/>
+<text x="815" y="369" text-anchor="end" font-size="16" fill="#506e7b" font-weight="520">3.88</text>
+<circle cx="141.458" cy="358.5" r="6.3" fill="#00786c" stroke="white" stroke-width="1.6"/>
+<text x="718" y="369" text-anchor="end" font-size="16" fill="#00786c" font-weight="630">2.05</text>
+<path d="M32 389L961 389" stroke="#bbd2cc" stroke-width="1"/>
+<text x="32" y="417" text-anchor="start" font-size="15" fill="#506e7b" font-weight="500">DUNEX   ·   18 missions   ·   16,994 scored windows   ·   Position reference shares the GPS receiver</text>
+</g></svg>

@@ -1,0 +1,5 @@
+# Additional packages used only to rebuild the six-page note
+matplotlib==3.11.2
+pillow==13.0.0
+reportlab==4.4.10
+pypdf==6.5.0

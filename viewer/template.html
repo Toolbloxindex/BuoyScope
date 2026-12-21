@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>BuoyScope · Recovering a buoy’s course</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a href="#content" class="skip">Skip to results</a>
+<header><div class="wrap head">
+  <a class="brand" href="#evidence" aria-label="BuoyScope field test">
+  <svg width="37" height="37" viewBox="0 0 42 42" aria-hidden="true">
+   <circle cx="21" cy="21" r="20" fill="#14373c"/><path d="M5 26 Q13 20 21 26 T37 26 M8 31 Q13 27 21 31 T34 31" fill="none" stroke="#88ded0" stroke-width="2.2"/>
+   <path d="M15 20 L20 11 L24 11 L28 20 Q20 23 15 20Z" fill="#fffdf3"/><path d="M22 6V12" stroke="#ff966f" stroke-width="3"/>
+  </svg>BuoyScope</a>
+  <nav aria-label="Sections"><a href="#evidence" data-tab="evidence">Field test</a><a href="#inspect" data-tab="inspect">Inspect a file</a><a href="#method" data-tab="method">How it works</a></nav>
+  <div class="offline"><span></span> Offline tool</div>
+</div></header>
+<main id="content" class="wrap">
+<noscript><p>Enable JavaScript for the interactive displays. The README and the technical report contain the complete findings.</p></noscript>
+<section id="evidence" class="page">
+  <div class="headline">
+   <div><p class="label">Duck, North Carolina &nbsp; / &nbsp; October 2021</p>
+   <h1>Recovering a <br>buoy’s course<span class="accent">.</span></h1>
+   <p class="lead">Two archived velocity fields still carry a pattern from the original GPS readings. Reconstruct the course at each turn, then check where the buoy actually moved.</p></div>
+   <div class="finding">
+    <span class="label">18 unseen missions &nbsp; / &nbsp; 6 dates</span>
+    <div id="primary" class="big">82.0%</div>
+    <p>lower mean squared error in eight-second displacement versus the published velocities.</p>
+    <a class="action" href="#inspect">Explore an example <span>↗</span></a>
+   </div>
+  </div>
+  <div class="section-title"><div><p class="label">01 &nbsp; / &nbsp; Validation</p><h2>Which estimate follows the track?</h2></div>
+   <label>Comparison<select id="interval"><option value="eight">8 seconds · primary</option><option value="two">2 seconds</option><option value="long">32 seconds</option><option value="dense">8 seconds · denser samples</option><option value="loose">8 seconds · gap rule only</option></select></label>
+  </div>
+  <p class="desc">The decoder uses only time and the two velocity fields. It sees no positions. Each test compares the estimated displacement to longitude and latitude from the <strong>same GPS receiver</strong>.</p>
+  <div class="grid">
+    <article class="card"><div class="cardhead"><h3>Displacement error</h3><span class="unit">m² &nbsp; · &nbsp; Lower is better</span></div>
+     <div id="modelbars" class="bars"></div>
+     <p class="note">Each mission has equal weight. The fitted correction can use every scored position in its own mission. Select a row below to see how individual missions compare.</p>
+    </article>
+    <aside class="card calm" aria-live="polite">
+      <div class="cardhead"><h3>Coverage</h3><span class="unit" id="win"></span></div>
+      <div class="number" id="cover"></div><div class="fill"><div id="fill"></div></div>
+      <p id="count"></p>
+      <hr><p id="gap" class="note"></p>
+      <p class="note" id="fallback"></p>
+    </aside>
+  </div>
+  <div class="section-title"><div><p class="label">02 &nbsp; / &nbsp; Field log</p><h2>All 18 missions</h2></div>
+   <label>Sort by<select id="sort"><option value="mission">Mission number</option><option value="cover">Lowest coverage</option><option value="skill">Lowest skill</option><option value="gain">Smallest improvement</option></select></label>
+  </div>
+  <p class="desc">Select any mission to inspect its errors. The bars show coverage. Skill compares squared error against assuming the buoy stayed still. A skill of one is perfect.</p>
+  <div class="grid field">
+   <article class="card flush"><div class="row heading" aria-hidden="true"><span>No.</span><span>Oct.</span><span>Covered</span><span>Skill</span><span>Used</span></div><div id="rows"></div></article>
+   <aside class="card sticky" id="details" aria-live="polite"></aside>
+  </div>
+  <div class="section-title"><div><p class="label">03 &nbsp; / &nbsp; Scope</p><h2>What could still be wrong?</h2></div></div>
+  <div class="three">
+   <article><h3>Shared instrument</h3><p>Position and estimated course can share GPS errors. The velocity and position streams may respond to motion at different rates. There are no raw receiver logs in this test.</p></article>
+   <article><h3>Missing motion</h3><p>Recovery fails across long gaps or poorly resolved turns. In mission 43 only 335 of 780 otherwise testable eight-second intervals qualify. Treat blank intervals as unknown.</p></article>
+   <article><h3>Remaining bias</h3><p>A fitted multiplier of 1.062 is the median across missions at eight seconds. The estimates shown apply no such correction. Speed, timing and direction can still be biased.</p></article>
+  </div>
+  <details><summary>What happened to the machine learning experiment?</summary>
+  <p>A separate study tried to infer the buoy’s processed vertical motion from its horizontal positions. A small neural network beat the linear comparison on seven of seven new-date missions. Its mean skill was 0.218 versus 0.185. Both the absolute result and the 0.033 improvement missed the prespecified thresholds of 0.350 and 0.050. That study stopped. The velocity decoder here uses geometry and arithmetic.</p></details>
+</section>
+<section class="page" hidden id="inspect">
+ <div class="intro"><p class="label">Local reconstruction &nbsp; / &nbsp; No uploads</p><h1>Follow the motion<span class="accent">.</span></h1>
+ <p class="lead">Try the synthetic example or choose an original mission file. The tool verifies its fingerprint before reading any fields. Data stays in memory on your device.</p></div>
+ <div class="filebar" id="drop">
+ <div><h3 id="fileName">Synthetic example</h3><p id="status" role="status">Known motion with the suspected course conversion applied.</p></div>
+ <div class="actions"><button id="demo" class="quiet" type="button">Reset example</button><button type="button" class="action" id="open">Choose .nc file</button><input type="file" id="local" hidden accept=".nc,application/x-netcdf"></div>
+ </div>
+ <details><summary>Where do I get a supported file?</summary>
+ <p>Open the <a href="https://zenodo.org/records/7757991" target="_blank" rel="noopener noreferrer">Zenodo record</a> and save an unmodified file. For a small first test, try <strong>mission_41.nc</strong> (2.3 MB). The 32 supported originals are missions 1–5, 8–16 and 28–45. Drag one onto the file bar or use the file picker. An external link opens only when selected. The source conditions apply to local exports.</p></details>
+ <div class="section-title">
+   <div><p class="label" id="observation">Simulated data</p><h2>Eight seconds at a time</h2></div>
+   <div class="actions"><label>Trajectory row<select id="trace"></select></label><button class="outline" type="button" id="csv">Save vertices · CSV</button></div>
+ </div>
+ <div class="grid tracks">
+  <article class="card">
+   <div class="cardhead"><h3>Motion from a common origin</h3><span class="unit">North ↑ &nbsp; East →</span></div>
+   <div id="map" class="graphic"></div>
+   <div class="legend"><span class="ref">Position</span><span class="repaired">Recovered</span><span class="raw">Published convention</span></div>
+   <div class="scrub"><button id="prev" type="button" aria-label="Previous interval">‹</button><input type="range" min="0" max="0" value="0" step="1" id="window" aria-label="Usable interval"><button id="next" type="button" aria-label="Next interval">›</button></div>
+   <div class="cardhead"><output id="time" for="window"></output><button type="button" id="worst" class="quiet">Largest remaining error</button></div>
+  </article>
+  <aside class="card calm">
+   <p class="label">End point error &nbsp; / &nbsp; metres</p><div id="endpoints" aria-live="polite"></div>
+   <hr><div id="aboutRow"></div>
+   <p class="note">Only connected, supported intervals appear. Rows are numbered from zero. The CSV lists vertices and whether each can be joined to the next. A blank heading denotes zero speed.</p>
+  </aside>
+ </div>
+ <p class="fine">Synthetic data demonstrates the proposed mechanism under ideal conditions. Real data includes receiver noise, shared GPS effects, gaps and filtering. Use for research only.</p>
+</section>
+<section class="page" id="method" hidden>
+ <div class="intro"><p class="label">Geometry &nbsp; / &nbsp; Units &nbsp; / &nbsp; Timing</p><h1>Read between samples<span class="accent">.</span></h1>
+ <p class="lead">A speed and a course become two numbers. If an angle in degrees is used directly as radians, the same buoy can appear to travel in a very different direction.</p></div>
+ <div class="grid">
+  <article class="card"><div class="cardhead"><h3>One hypothetical reading</h3><span class="unit">Speed fixed at 3.60 km/h</span></div>
+   <div id="compass" class="graphic"></div><div class="legend"><span class="raw">Encoded direction</span><span class="repaired">Recovered course</span></div>
+   <div class="scrub"><input id="course" aria-label="Course in degrees" type="range" min="0" max="36000" value="25240" step="1"><output id="angle" for="course"></output></div>
+  </article>
+  <aside class="card"><h3>Turn the course dial</h3><p>The orange arrow uses the numeric course in sine and cosine as radians. The teal arrow uses degrees clockwise from north. Both arrows here have unit length to isolate direction.</p><div id="vectors"></div>
+  <p class="note">The original speed is in km/h. Correct interpretation of a 3.60 km/h magnitude gives 1.00 m/s. Applying only this conversion preserves the mistaken direction.</p></aside>
+ </div>
+ <div class="section-title"><div><p class="label">The inverse</p><h2>Find the hidden turn</h2></div></div>
+ <div class="grid">
+  <article class="card"><div class="cardhead"><h3>Two components of velocity</h3><span class="unit">Synthetic geometry</span></div><div id="vertex" class="graphic"></div>
+  <div class="scrub"><label for="phase">Turn fraction</label><input id="phase" type="range" min="5" max="95" step="1" value="34"><output for="phase" id="fraction"></output></div>
+  <p class="note">The sample clock misses the corner. Slide it and watch the four observations move. Extending the two lines locates the same turn.</p></article>
+  <aside class="card"><h3>Why it works</h3><ol>
+    <li>Linear interpolation draws straight lines between the original velocity readings. A change in slope can reveal the hidden junction.</li>
+    <li>The middle slope is a weighted average of its neighbors. Its weight estimates when the turn happened, even for a change of speed in a straight line.</li>
+    <li>Test the recovered magnitude and direction against a finite list of candidate GPS readings. Reject ambiguous or unsupported values. Interpolate the recovered physical components only across validated connections.</li></ol></aside>
+ </div>
+ <div class="section-title"><div><p class="label">Falsification</p><h2>Can another grid explain it?</h2></div></div>
+ <div class="three">
+   <article><div class="med">568,367</div><h3>Joint matches</h3><p>Nearly every candidate with a nonzero centesimal speed also matches the unusual course convention. Two independently formulated calculations agree at 498,526 shared vertices.</p></article>
+   <article><div class="med">34</div><h3>Ordinary angles</h3><p>A conventional grid of hundredths of a degree gives only 34 joint hits. Rotating the unusual grid by √2 − 1 radians gives zero.</p></article>
+   <article><div class="med">568,366</div><h3>A revealing ambiguity</h3><p>Rotate the grid by 0.01 radians and the matches return. Grid hits alone cannot fix the absolute origin. The public code and comparison with positions supply separate evidence.</p></article>
+ </div>
+ <details><summary>Sources, methods and reproduction</summary>
+ <p>The <a href="https://doi.org/10.5194/essd-15-5135-2023">data paper</a> describes the sensor processing. See the <a href="https://doi.org/10.5281/zenodo.10198469">archived version 1.0</a>, <a href="https://github.com/SASlabgroup/DUNEXMainExp/blob/7f180077f0e8818a0e9d364cae0f28034226e669/tools/buildIndividualMissionNC.py#L291-L298">calculation</a> and <a href="https://github.com/SASlabgroup/DUNEXMainExp/blob/7f180077f0e8818a0e9d364cae0f28034226e669/tools/build_final_nc.py#L375-L409">field labels</a>. Their numerical signature agrees with this hypothesis. The exact build history is unknown.</p>
+ <p>The primary study used disjoint eight-second windows on six dates after 14 exploratory missions. Forecast fingerprints preceded the position comparison. The source package includes the frozen protocol, all denominators, the negative wave-height study and reproducible Python and JavaScript checks.</p>
+ </details>
+</section>
+</main>
+<footer><div class="wrap"><div><strong>BuoyScope</strong> &nbsp; / &nbsp; Research only. Unsuitable for navigation.</div><p>Data from E. J. Rainville, J. Thomson, M. Moulton and M. Derakhti · <a href="https://doi.org/10.5281/zenodo.7757991">DUNEX, October 2021</a> · Supported by the U.S. Coastal Research Program (USCRP) and the Field Research Facility at Duck, NC. Review the <a href="https://zenodo.org/records/7757991/files/README.md">archive terms</a> before use or reproduction.</p></div></footer>
+<script id="data" type="application/json">@@JSON@@</script>
+<script>@@ENGINE@@</script>
+<script>@@APP@@</script>
+</body></html>

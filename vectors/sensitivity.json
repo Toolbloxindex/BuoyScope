@@ -1,0 +1,154 @@
+{
+  "horizontal": {
+    "imu_decoded": 0.030769,
+    "imu_position": 0.035439,
+    "imu_original": 0.029185,
+    "position_decoded": 0.549241
+  },
+  "development": [
+    {
+      "mission": 1,
+      "n": 95651,
+      "imu_decoded": 0.020398,
+      "imu_position": 0.032859,
+      "imu_original": 0.024073,
+      "position_decoded": 0.657917
+    },
+    {
+      "mission": 2,
+      "n": 10115,
+      "imu_decoded": 0.045509,
+      "imu_position": 0.093121,
+      "imu_original": 0.045587,
+      "position_decoded": 0.609991
+    },
+    {
+      "mission": 3,
+      "n": 70710,
+      "imu_decoded": 0.026676,
+      "imu_position": 0.016996,
+      "imu_original": 0.065504,
+      "position_decoded": 0.611197
+    },
+    {
+      "mission": 4,
+      "n": 43209,
+      "imu_decoded": 0.00941,
+      "imu_position": 0.01151,
+      "imu_original": 0.020683,
+      "position_decoded": 0.51201
+    },
+    {
+      "mission": 5,
+      "n": 7125,
+      "imu_decoded": 0.030755,
+      "imu_position": 0.038019,
+      "imu_original": 0.020993,
+      "position_decoded": 0.397289
+    },
+    {
+      "mission": 8,
+      "n": 38287,
+      "imu_decoded": 0.062456,
+      "imu_position": 0.039969,
+      "imu_original": 0.034583,
+      "position_decoded": 0.719329
+    },
+    {
+      "mission": 9,
+      "n": 1244,
+      "imu_decoded": 0.270659,
+      "imu_position": 0.407281,
+      "imu_original": 0.310196,
+      "position_decoded": 0.469417
+    },
+    {
+      "mission": 10,
+      "n": 1195,
+      "imu_decoded": 0.161782,
+      "imu_position": 0.165403,
+      "imu_original": 0.168016,
+      "position_decoded": 0.454532
+    },
+    {
+      "mission": 11,
+      "n": 11902,
+      "imu_decoded": 0.071502,
+      "imu_position": 0.048823,
+      "imu_original": 0.026804,
+      "position_decoded": 0.554225
+    },
+    {
+      "mission": 12,
+      "n": 95512,
+      "imu_decoded": 0.010809,
+      "imu_position": 0.004019,
+      "imu_original": 0.012799,
+      "position_decoded": 0.597286
+    },
+    {
+      "mission": 13,
+      "n": 107583,
+      "imu_decoded": 0.020062,
+      "imu_position": 0.011259,
+      "imu_original": 0.017203,
+      "position_decoded": 0.516754
+    },
+    {
+      "mission": 14,
+      "n": 62696,
+      "imu_decoded": 0.030783,
+      "imu_position": 0.02107,
+      "imu_original": 0.031025,
+      "position_decoded": 0.431502
+    },
+    {
+      "mission": 15,
+      "n": 99067,
+      "imu_decoded": 0.026667,
+      "imu_position": 0.022747,
+      "imu_original": 0.027344,
+      "position_decoded": 0.557758
+    },
+    {
+      "mission": 16,
+      "n": 90163,
+      "imu_decoded": 0.041298,
+      "imu_position": 0.046263,
+      "imu_original": 0.031094,
+      "position_decoded": 0.544257
+    }
+  ],
+  "confirmation": {
+    "pooled": {
+      "published": 0.853678,
+      "affine": 0.4705
+    },
+    "without": {
+      "2021-10-12": {
+        "published": 0.818414,
+        "affine": 0.387592
+      },
+      "2021-10-13": {
+        "published": 0.818552,
+        "affine": 0.388612
+      },
+      "2021-10-14": {
+        "published": 0.834702,
+        "affine": 0.401555
+      },
+      "2021-10-15": {
+        "published": 0.82048,
+        "affine": 0.369367
+      },
+      "2021-10-17": {
+        "published": 0.810942,
+        "affine": 0.43594
+      },
+      "2021-10-18": {
+        "published": 0.818404,
+        "affine": 0.390731
+      }
+    }
+  }
+}
