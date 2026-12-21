@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T07:31:37+00:00",
+  "sha256": "c47772e4b927516788603c07e5f87dcbda3690ebc6954fe847520ae1c9e33d3b",
+  "snapshot": {
+    "run": "drift-bearing",
+    "created_utc": "2026-12-21T07:31:37+00:00",
+    "stage": "confirmation",
+    "parent_run": "drift-vector",
+    "question": "Do the joint velocity-grid signature and useful GPS course inversion persist in the next 18 DUNEX deployments?",
+    "user_and_decision": "A wave researcher deciding whether to rely on velocity_ew and velocity_ns for direction, drift and wave kinematics. Diagnose specific public files and recover testable estimates without raw logs or contact. No claim about the paper's main conclusions.",
+    "closest_work_and_urls": "https://github.com/SASlabgroup/DUNEXMainExp/blob/7f180077f0e8818a0e9d364cae0f28034226e669/tools/buildIndividualMissionNC.py#L291-L298 and tools/build_final_nc.py, https://www.gpsd.io/NMEA.html and https://doi.org/10.5194/essd-15-5135-2023",
+    "novel_difference": "Restore elapsed-time slope transitions including collinear changes. Compare against an independently developed bearing enumeration and the original angle intersection detector. Freeze every course, speed, time and edge before any position reference. Test all unit, motion and registration controls in the locked design.",
+    "data_version_access_and_rights": "Zenodo 7757991. U.S. Coastal Research Program. Rainville et al. DUNEX Oct 2021, noncommercial scholarly analysis only. Keep data local. No raw sensor or corrected records will be published without a separate basis.",
+    "ground_truth_and_limitations": "Zenodo fields, in-file labels, public code and GPS geographic displacements across fixed intervals as a separate consistency measurement. The latter use the same GPS module. No raw logs, absolute truth, causal attribution or general device claims.",
+    "independent_unit_and_split": "All 18 published files in the reserved block 28–45 on October 12, 13, 14, 15, 17 and 18. No dates overlap any of 24 development missions. Summarize disjoint intervals within each deployment then weight deployments equally. Hold 25 files beyond 45 unused.",
+    "baselines_and_budget": "Published, divide by 3.6, swap, unrestricted affine fitted per mission on all reference displacements, no motion, wrong speed units, mathematical angle, reflection, rotation, half-trace displacement. Exact integration and 10^-7 forward reproduction. Report magnitude uncertainty.",
+    "primary_metric_and_minimum_effect": "Require >=70% nominal knots, >=100x enrichment, at least 100k overlaps with pilot at <=0.01% conflicts, >=70% coverage of eligible eight-second windows. Relative MSE reduction >=50% vs reported vectors, >=20% vs unrestricted per-mission affine, both in >=75% paired wins and on >=5 dates. Beat every fixed alternative. Require >=0.40 mean reference-energy skill and positive median within-trace skill. Denser sensitivity must beat published with >=50% coverage. Full gates in vectors/design.md.",
+    "stop_condition": "Any threshold miss stops promotion. Below 15 missions each with ten intervals or fewer than five dates gives inconclusive. No raw receiver logs or general accuracy claim.",
+    "negative_control": "Synthetic irregular clocks and collinear speed changes, ordinary and rotated phase grids, near-grid phase ambiguity, half-trace displacement, remove trace means, temporal density, seconds 2 and 32. Quantify energy where omitted.",
+    "cost_ceiling_and_time_limit": "0 CU. 800000000 public bytes including retries. 900 CPU seconds. Keep >=5 GB disk free. No external raw uploads.",
+    "command": "cd ../BuoyScope && python -B vectors/confirm.py fetch && python -B vectors/confirm.py check  # locked SHA-256 431564581b8d37932d338958b18513bdfd34d08d61ba1146ae4d10f0bf9d2aa7"
+  }
+}

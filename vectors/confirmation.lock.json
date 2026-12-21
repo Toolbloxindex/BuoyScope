@@ -1,0 +1,37 @@
+{
+  "manifest": {
+    "files": {
+      "ALLOCATION.md": "0a341c7b240fc1999071ea70336131eda3e5f3fa9daccb4a0b7d814175caedff",
+      "data.py": "e63ec56b9edf0ff2a8ad012f8cdf9ca6628e189547cf4d1663d06e996c2e158d",
+      "inputs.json": "72af623254f5545bc00ec7942dc8902ce6dd1319f81b4d041538291f32f921a4",
+      "requirements.txt": "55348aafdcd9ffa48bf3d011e4fa8b1cd6ac0166f523f9332e10e4339c154938",
+      "vectors/assess.py": "efe2ca8b585e97c6d1ffd531fd3d6811d5b1e444a703afe126e7beb7cec38c57",
+      "vectors/clocked.py": "3d0ddb648b2717a17348b2917b94ee17cab6123a60405806efbbd8f7d60d5f23",
+      "vectors/confirm.py": "84e30ecc0281f3ccef22617b9ac4cdcb0d378e3978763103f4629731d1b9e2a4",
+      "vectors/decode.py": "57fd76c9821245dfd49359f71d697f8202a50ab3c39265237c1cabb31d412699",
+      "vectors/design.md": "ad3f06770c26263dc73f0474af70c81f5a66935261eb0eb3b35f51625ea5944d",
+      "vectors/test_clocked.py": "b41faa25de118f9e5965ac6c7def620bed1544523abfa5ac6360eccabe321311"
+    },
+    "missions": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ]
+  },
+  "utc": "2026-12-21T07:31:08+00:00"
+}
