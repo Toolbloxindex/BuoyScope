@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T07:00:50+00:00",
+  "sha256": "09e18c49beab7359dabfcb97f5a247022898f9e5bcb2fb9ed51b3e9e018f6067",
+  "snapshot": {
+    "run": "drift-vector",
+    "created_utc": "2026-12-21T07:00:50+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Do the two published horizontal velocity components preserve a distinctive degree-as-radian and km/h-as-m/s numerical signature, and can the physical horizontal vectors be reconstructed from them alone?",
+    "user_and_decision": "A wave researcher deciding whether to rely on velocity_ew and velocity_ns for direction, drift and wave kinematics. Diagnose specific public files and recover testable estimates without raw logs or contact. No claim about the paper's main conclusions.",
+    "closest_work_and_urls": "https://github.com/SASlabgroup/DUNEXMainExp/blob/7f180077f0e8818a0e9d364cae0f28034226e669/tools/buildIndividualMissionNC.py#L291-L298 and tools/build_final_nc.py, https://www.gpsd.io/NMEA.html and https://doi.org/10.5194/essd-15-5135-2023",
+    "novel_difference": "Geometric intersection of adjacent linear pieces in two velocity coordinates removes unknown timing fractions. Test reconstruction of a joint grid of magnitude and heading and invert it before ordinary interpolation, then validate against unused coordinates. The source suggests a failure. Only fresh deployment evidence can confirm it.",
+    "data_version_access_and_rights": "Zenodo 7757991. U.S. Coastal Research Program. Rainville et al. DUNEX Oct 2021, noncommercial scholarly analysis only. Keep data local. No raw sensor or corrected records will be published without a separate basis.",
+    "ground_truth_and_limitations": "Zenodo fields, in-file labels, public code and GPS geographic displacements across fixed intervals as a separate consistency measurement. The latter use the same GPS module. No raw logs, absolute truth, causal attribution or general device claims.",
+    "independent_unit_and_split": "All 14 training missions through #16. Course and magnitude signature explored in missions 1 9 13 and 16 and correlations in all 14. Other missions untouched. One mission is the unit. Quantify lost intervals.",
+    "baselines_and_budget": "Published vectors, divide by 3.6 only, rotate or reflect components, best global 2x2 linear fit, corrected course without units, rotated and permuted null. Use fixed displacements of 2 and 8 seconds; no time alignment. Other intervals descriptive.",
+    "primary_metric_and_minimum_effect": "At least 50% coverage of nominal 4 Hz nonmissing positions by unique plausible recovered knots. Both-grid hits must exceed correct-degree and phase-offset controls by at least 100 times. Require >=50% relative MSE reduction vs published and >=25% vs best common linear transform at 8 s, with improvement in >=10 of 14 missions. Report raw variance skill and missing counts.",
+    "stop_condition": "Any restored velocity inconsistent with forward convention on its own accepted integer heading or magnitude, weak recovery or missed gates blocks promotion. Omit unrecoverable values. Do not equate correlations with source proof.",
+    "negative_control": "Use synthetic traces with known degree and speed, a correct-convention negative control, a rotated codebook, swapped axes, phase permutation, direct interpolation counterexample. Compare signed components with same-device positions separately. No GPS positions, heights or other file columns used in decoder.",
+    "cost_ceiling_and_time_limit": "0 CU. CPU first, 900 CPU seconds, no new measurement requests. Reuse 280425649 development bytes. 3 GB memory limit. Local work only.",
+    "command": "cd ../BuoyScope && python -B data.py train && python -B vectors/pilot.py --check"
+  }
+}

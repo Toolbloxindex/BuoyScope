@@ -1,0 +1,412 @@
+{
+  "name": "Measurements of nearshore waves through coherent arrays of free-drifting wave buoys",
+  "record": 7757991,
+  "paper": "https://doi.org/10.5194/essd-15-5135-2023",
+  "doi": "https://doi.org/10.5281/zenodo.7757991",
+  "version": "2023",
+  "credit": "Rainville, Thomson, Moulton and Derakhti. US Coastal Research Program, DUNEX, October 2021.",
+  "files": [
+    {
+      "number": 1,
+      "name": "mission_1.nc",
+      "bytes": 15805735,
+      "md5": "d0412d3f4e52d8f5cdd06e3ad627a3f2"
+    },
+    {
+      "number": 2,
+      "name": "mission_2.nc",
+      "bytes": 2851719,
+      "md5": "3735e2732020f9c4891578b7a8c1a428"
+    },
+    {
+      "number": 3,
+      "name": "mission_3.nc",
+      "bytes": 20893031,
+      "md5": "b6e7db633f93d3173e327c86d47b1895"
+    },
+    {
+      "number": 4,
+      "name": "mission_4.nc",
+      "bytes": 11508935,
+      "md5": "7d4695d3ca222128fe21f33a14d94f1b"
+    },
+    {
+      "number": 5,
+      "name": "mission_5.nc",
+      "bytes": 5858791,
+      "md5": "0e0fe6d3e4f390bbd028e2e0dede55ea"
+    },
+    {
+      "number": 8,
+      "name": "mission_8.nc",
+      "bytes": 14635505,
+      "md5": "4789e41009b2a9e105c5a038158835f0"
+    },
+    {
+      "number": 9,
+      "name": "mission_9.nc",
+      "bytes": 2400145,
+      "md5": "c1586046c383ffc3cb85205f540ef0aa"
+    },
+    {
+      "number": 10,
+      "name": "mission_10.nc",
+      "bytes": 13855826,
+      "md5": "3d8e0bbcf60ac397ca788f0c754ded7e"
+    },
+    {
+      "number": 11,
+      "name": "mission_11.nc",
+      "bytes": 6312936,
+      "md5": "e1d00da9577545d59cf17b85d92b73fe"
+    },
+    {
+      "number": 12,
+      "name": "mission_12.nc",
+      "bytes": 28700776,
+      "md5": "017fdc8462e5a238ac107b3987ff5907"
+    },
+    {
+      "number": 13,
+      "name": "mission_13.nc",
+      "bytes": 39815186,
+      "md5": "830263453917c5d1a08955e608d23802"
+    },
+    {
+      "number": 14,
+      "name": "mission_14.nc",
+      "bytes": 26851816,
+      "md5": "29cf1fe31ffced8eb54ab4eee3f75def"
+    },
+    {
+      "number": 15,
+      "name": "mission_15.nc",
+      "bytes": 43708776,
+      "md5": "4b6a523f6acc76e9a0e0dde09293d779"
+    },
+    {
+      "number": 16,
+      "name": "mission_16.nc",
+      "bytes": 47226472,
+      "md5": "11fb4ccaa33f9dfef04513c7dad6f3c4"
+    },
+    {
+      "number": 17,
+      "name": "mission_17.nc",
+      "bytes": 30550792,
+      "md5": "09c43d68fef57cc205a597b85154970f"
+    },
+    {
+      "number": 18,
+      "name": "mission_18.nc",
+      "bytes": 82338376,
+      "md5": "022721a46e37dc3326a4334e21618191"
+    },
+    {
+      "number": 19,
+      "name": "mission_19.nc",
+      "bytes": 55038536,
+      "md5": "a3a2d9003920e72129528445480c114a"
+    },
+    {
+      "number": 20,
+      "name": "mission_20.nc",
+      "bytes": 49358216,
+      "md5": "99dfcf2672087955b2e678fe9ccf37af"
+    },
+    {
+      "number": 21,
+      "name": "mission_21.nc",
+      "bytes": 76872136,
+      "md5": "ab627214c391d44f21dd38620a03439e"
+    },
+    {
+      "number": 22,
+      "name": "mission_22.nc",
+      "bytes": 33386536,
+      "md5": "5ec784d21223df8e3631e889edf31ef1"
+    },
+    {
+      "number": 23,
+      "name": "mission_23.nc",
+      "bytes": 32357416,
+      "md5": "9d57708eb1f7342c15a3b4ed97e9d317"
+    },
+    {
+      "number": 24,
+      "name": "mission_24.nc",
+      "bytes": 60852616,
+      "md5": "ea0cb5a8b526666130054aaa762af6a6"
+    },
+    {
+      "number": 25,
+      "name": "mission_25.nc",
+      "bytes": 73668296,
+      "md5": "3b5a5e900a03dbe910298307053b6e25"
+    },
+    {
+      "number": 26,
+      "name": "mission_26.nc",
+      "bytes": 90522952,
+      "md5": "b2c2d4c51ca0c0a90a65f23731836694"
+    },
+    {
+      "number": 28,
+      "name": "mission_28.nc",
+      "bytes": 34619752,
+      "md5": "b4ffce181387553abf02f1ec1a646318"
+    },
+    {
+      "number": 29,
+      "name": "mission_29.nc",
+      "bytes": 13979458,
+      "md5": "16572a0fe7561c8a3ea5e15e6f1064e8"
+    },
+    {
+      "number": 30,
+      "name": "mission_30.nc",
+      "bytes": 29175656,
+      "md5": "c9b75fc63405cad706cc00edfcb39202"
+    },
+    {
+      "number": 31,
+      "name": "mission_31.nc",
+      "bytes": 26773256,
+      "md5": "57aa16258286bc6603fc9ef898b94fc0"
+    },
+    {
+      "number": 32,
+      "name": "mission_32.nc",
+      "bytes": 8974216,
+      "md5": "4e1be85724783d4d13435a75101b13b2"
+    },
+    {
+      "number": 33,
+      "name": "mission_33.nc",
+      "bytes": 20370658,
+      "md5": "c12c302a6cdd3e856bf2af3218059990"
+    },
+    {
+      "number": 34,
+      "name": "mission_34.nc",
+      "bytes": 1853896,
+      "md5": "84cda84d5b78620c4b18fccb51c5eaaa"
+    },
+    {
+      "number": 35,
+      "name": "mission_35.nc",
+      "bytes": 4763912,
+      "md5": "7d1846993ea8d444e4da99fe2249a7e8"
+    },
+    {
+      "number": 36,
+      "name": "mission_36.nc",
+      "bytes": 15806792,
+      "md5": "e5cf114f9d5ccf373cd268832cb22b83"
+    },
+    {
+      "number": 37,
+      "name": "mission_37.nc",
+      "bytes": 4115592,
+      "md5": "155189b05c616b41b6058d1714c8a5d0"
+    },
+    {
+      "number": 38,
+      "name": "mission_38.nc",
+      "bytes": 51838632,
+      "md5": "6dfbe96c1a8889cf665db2ba6738d6e9"
+    },
+    {
+      "number": 39,
+      "name": "mission_39.nc",
+      "bytes": 24321032,
+      "md5": "bfd843727c3cb3e1b99090e69141e5b1"
+    },
+    {
+      "number": 40,
+      "name": "mission_40.nc",
+      "bytes": 41721352,
+      "md5": "74c9dd9b322d5a29d5fb63c14acb71d2"
+    },
+    {
+      "number": 41,
+      "name": "mission_41.nc",
+      "bytes": 2324712,
+      "md5": "98e85f2526c1c8766f743596ed0aa4da"
+    },
+    {
+      "number": 42,
+      "name": "mission_42.nc",
+      "bytes": 47870632,
+      "md5": "aa69dcacf495cb2d56af7db9a6d57076"
+    },
+    {
+      "number": 43,
+      "name": "mission_43.nc",
+      "bytes": 63102152,
+      "md5": "bedb4e91be923480b81ec074c391bcbf"
+    },
+    {
+      "number": 44,
+      "name": "mission_44.nc",
+      "bytes": 58672456,
+      "md5": "cacc91141368c7c1e5dad7b7e972f561"
+    },
+    {
+      "number": 45,
+      "name": "mission_45.nc",
+      "bytes": 22701416,
+      "md5": "840ae1791e3353e3057bd288762fd056"
+    },
+    {
+      "number": 46,
+      "name": "mission_46.nc",
+      "bytes": 4101256,
+      "md5": "aab3d8aae98b84f75c8b1d0036a1f24b"
+    },
+    {
+      "number": 48,
+      "name": "mission_48.nc",
+      "bytes": 3553416,
+      "md5": "874e991aa0aaa2b0ef862be233211341"
+    },
+    {
+      "number": 50,
+      "name": "mission_50.nc",
+      "bytes": 31613032,
+      "md5": "7ec1cd7c53487fd98142669d0a090ac6"
+    },
+    {
+      "number": 51,
+      "name": "mission_51.nc",
+      "bytes": 6090632,
+      "md5": "971b1c9f9ade19389f4c8c96c4420843"
+    },
+    {
+      "number": 54,
+      "name": "mission_54.nc",
+      "bytes": 45120552,
+      "md5": "cf69640eb954b78b09ef03531414fd6d"
+    },
+    {
+      "number": 56,
+      "name": "mission_56.nc",
+      "bytes": 38247016,
+      "md5": "18adb4cb8e9ce80b18c9f90290ece2e4"
+    },
+    {
+      "number": 58,
+      "name": "mission_58.nc",
+      "bytes": 9422706,
+      "md5": "ca6c3d9fc92e169533be05fc6dc7dce4"
+    },
+    {
+      "number": 59,
+      "name": "mission_59.nc",
+      "bytes": 18719026,
+      "md5": "3c6184c1c25a8bde7f848a1fd896098e"
+    },
+    {
+      "number": 60,
+      "name": "mission_60.nc",
+      "bytes": 9347186,
+      "md5": "924cb59da1343199c553d53d48bad1f5"
+    },
+    {
+      "number": 63,
+      "name": "mission_63.nc",
+      "bytes": 14585192,
+      "md5": "5d2740ee5bce2173f7ef4e78c34df903"
+    },
+    {
+      "number": 66,
+      "name": "mission_66.nc",
+      "bytes": 21648872,
+      "md5": "a72713fcd32a1a3f96e9531a2002e1c3"
+    },
+    {
+      "number": 67,
+      "name": "mission_67.nc",
+      "bytes": 40686472,
+      "md5": "05000a5e61df4cfba98577696440e1e9"
+    },
+    {
+      "number": 68,
+      "name": "mission_68.nc",
+      "bytes": 42529832,
+      "md5": "7f96f14f8e6eb8756b9759eb446c72e3"
+    },
+    {
+      "number": 69,
+      "name": "mission_69.nc",
+      "bytes": 30070472,
+      "md5": "b0fd52ea5d3c51b2015657c869c5ea4d"
+    },
+    {
+      "number": 71,
+      "name": "mission_71.nc",
+      "bytes": 36060456,
+      "md5": "ac23469c8d3e1eabedc38f8a6e54474c"
+    },
+    {
+      "number": 72,
+      "name": "mission_72.nc",
+      "bytes": 60995496,
+      "md5": "14443520d30fd298198a42b1b5973e44"
+    },
+    {
+      "number": 73,
+      "name": "mission_73.nc",
+      "bytes": 30053096,
+      "md5": "3077e6c899deb465ded016f29ef48956"
+    },
+    {
+      "number": 74,
+      "name": "mission_74.nc",
+      "bytes": 26364552,
+      "md5": "420bb15cde160e161dc075c6a3517ca8"
+    },
+    {
+      "number": 75,
+      "name": "mission_75.nc",
+      "bytes": 13209736,
+      "md5": "96c5d228615daa20e5ddf9a8584d2f4e"
+    },
+    {
+      "number": 76,
+      "name": "mission_76.nc",
+      "bytes": 14593512,
+      "md5": "a2a52b8d420035f8911bbfd2a4fbf570"
+    },
+    {
+      "number": 77,
+      "name": "mission_77.nc",
+      "bytes": 13381032,
+      "md5": "7963f0e46ec9813c0f0a5d7f0fb372c4"
+    },
+    {
+      "number": 78,
+      "name": "mission_78.nc",
+      "bytes": 28211592,
+      "md5": "afdccd85ba00e450b4c72d67d2fc3716"
+    },
+    {
+      "number": 79,
+      "name": "mission_79.nc",
+      "bytes": 10565992,
+      "md5": "3dd8bbb8eed5d14fe9fe233bafb13377"
+    },
+    {
+      "number": 80,
+      "name": "mission_80.nc",
+      "bytes": 9816392,
+      "md5": "39b775ba9dc25f54f5b6bd08cfd216d9"
+    },
+    {
+      "number": 81,
+      "name": "mission_81.nc",
+      "bytes": 25002856,
+      "md5": "27406636e567a6a328803f4f84b94cd9"
+    }
+  ]
+}

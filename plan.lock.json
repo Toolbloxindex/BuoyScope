@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T06:56:09+00:00",
+  "sha256": "7e02f3b32c57c991c8a7cf8448b277ce239af7eb186d58cbd01624512192d0d3",
+  "snapshot": {
+    "run": "drift-height",
+    "created_utc": "2026-12-21T06:56:09+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can only the horizontal GPS track on a small drifting buoy recover the time history of its separate vertical inertial sensor at a new deployment? Does a nonlinear learned method improve the estimate?",
+    "user_and_decision": "Assess which nearshore research archives could be reconstructed from their horizontal tracks when the vertical channel is missing. Offline wave reconstruction, no future or navigation claims.",
+    "closest_work_and_urls": "https://doi.org/10.5194/essd-15-5135-2023 documents motion correction and 12 Hz grid. https://doi.org/10.1175/JTECH-D-11-00128.1 and https://os.copernicus.org/articles/14/1449/2018/ use GPS for wave statistics, https://doi.org/10.1016/j.oceaneng.2021.108871 uses measured waves from sparse arrays.",
+    "novel_difference": "Compare a local nonlinear estimator against finite-depth Airy motion, depth-scaled and learned linear transfer from the cross-shore and along-shore tracks. Predict signed, time-resolved heave avoiding any wave labels or amplitude statistics at inference. Reject a claim of wavefield imaging from this task alone.",
+    "data_version_access_and_rights": "https://doi.org/10.5281/zenodo.7757991. 2023 DUNEX deployment files, measurements by Rainville, Thomson, Moulton and Derakhti. Scholarly use, USCRP acknowledgement, no commercial reuse. Distribute summaries and original code only. Only mission IDs through 26 permitted at this stage.",
+    "ground_truth_and_limitations": "Published sea_surface_elevation from corrected and integrated vertical accelerometer, not geodetic truth. Use central segments of finite 12 Hz windows on the common time axis, plotted at 4 Hz in metres. Predict from xFRF and yFRF only. Time interpolation and cleaning can share sensor validity. No shifts or fits to test heights.",
+    "independent_unit_and_split": "14 available missions 1-16 for training and development. 10 missions 17-26 reserved pilot scoring, all windows grouped by mission. Report same hardware, dates and sensitivity to shared dates. Missions 28 and later strictly out of scope. First five headers, timestamps, coordinate ranges seen before plan, no targets.",
+    "baselines_and_budget": "Physical depth transfer, grid-calibrated filter, supervised linear filter with cross-shore conditioning, time-domain CNN trained on the same local track pairs, flat zero, mismatch and time-shift controls. Keep the strongest mean competitor. Lock test predictions before reading target heights.",
+    "primary_metric_and_minimum_effect": "Per-mission skill 1 minus sum squared error over sum squared reference on fixed central windows, then equal mission weights. Recoverable if strongest coherent GPS method mean >=0.35 with >=70% of missions positive, matched-minus-time-displaced median >=0.20. ML advantage separately requires >=0.05 absolute above best physics or supervised linear method and >=70% wins. Freeze candidate, implementation and evaluation before pilot mission acquisition.",
+    "stop_condition": "Below 7 eligible pilot missions, inconclusive. Failed control or absolute skill gate stops reconstruction claim. Missing ML threshold stops that advantage. No signal in training controls, stop without using later evaluation. No rescue by shifting time against a test probe.",
+    "negative_control": "Displace time within matched windows by a fixed offset, reverse or replace coordinates, slow position or mean only. Exclude all velocity, attitude, deployment IDs and device IDs from model input. Treat neighboring orbits and shared filtering as limitations.",
+    "cost_ceiling_and_time_limit": "Local CPU first. At most 900 GPU seconds, 2200 CPU seconds and 1.15 GB public download including retries. No CU in this pilot. Use no other experiments for model selection.",
+    "command": "cd ../BuoyScope && python -B data.py all && python -B evaluate.py check  # early allocation sha256 0a341c7b240fc1999071ea70336131eda3e5f3fa9daccb4a0b7d814175caedff"
+  }
+}
