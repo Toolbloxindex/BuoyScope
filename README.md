@@ -2,7 +2,7 @@
 
 **Recover a buoy’s course and speed from two resampled velocity components.** Open a local DUNEX file to compare the published and recovered paths against movement measured by GPS. The decoder uses only time and two velocity fields. Positions are withheld until scoring.
 
-[Offline viewer](BuoyScope.html) · [Six-page research note](note/BuoyScope.pdf) · [Protocol](vectors/design.md) · [All mission results](vectors/confirmation.json) · [Reproduction guide](REPRODUCE.md)
+[**Open live interactive viewer**](https://toolbloxindex.github.io/BuoyScope/) · [Offline HTML](BuoyScope.html) · [Six-page research note](note/BuoyScope.pdf) · [Protocol](vectors/design.md) · [All mission results](vectors/confirmation.json) · [Reproduction guide](REPRODUCE.md)
 
 > On 18 previously unused missions across six dates, decoding lowered eight-second displacement MSE by **82.0%** against the published values and **39.4%** against a separate affine correction fitted to the reference positions of each mission. Both comparisons improved on all 18 missions. Estimates covered **92.7%** of eligible intervals.
 
@@ -65,3 +65,7 @@ The weakest coverage was **335 of 780 windows** in mission 43. The median fitted
 E. J. Rainville, J. Thomson, M. Moulton and M. Derakhti, [DUNEX October 2021](https://doi.org/10.5194/essd-15-5135-2023), Duck, North Carolina. The data were collected with support from the **U.S. Coastal Research Program (USCRP)** and the U.S. Army Engineer Research and Development Center’s Field Research Facility. The [Zenodo originals](https://doi.org/10.5281/zenodo.7757991) used here match [Dryad v2](https://doi.org/10.5061/dryad.hx3ffbgk0) in filename, size and SHA-256.
 
 Respect the [archive conditions](https://zenodo.org/records/7757991/files/README.md) for scholarly use, attribution and permission before commercial use or reproduction. No original or reconstructed measurement arrays are distributed here.
+
+## License
+
+Original code and documentation in this repository are licensed under the [MIT License](LICENSE). Referenced DUNEX datasets retain their original archive terms (see Sources and credit above).
