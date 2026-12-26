@@ -45,7 +45,7 @@ Because shifting the grid by its own spacing leaves 568,366 of 568,367 matches i
 
 1. Open the [**live interactive viewer**](https://toolbloxindex.github.io/BuoyScope/) or download [BuoyScope.html](BuoyScope.html) and open it locally (no remote scripts, fonts, or file uploads).
 2. Under **How it works**, vary the course dial and sampling phase to observe how corners survive 12 Hz linear interpolation.
-3. To inspect a real trace locally, download [mission 41](https://zenodo.org/records/7757991/files/mission_41.nc?download=1) (2.3 MB) from [Zenodo 7757991](https://doi.org/10.5281/zenodo.7757991), select **Inspect a file**, and compare GPS positions, published velocities, and recovered paths. Export any trajectory row as CSV (a zero in `use_to_next` marks where interpolation must stop).
+3. To inspect a real trace locally, download [mission 41](https://zenodo.org/records/7757991/files/mission_41.nc?download=1) (2.3 MB) from [Zenodo 7757991](https://zenodo.org/records/7757991), select **Inspect a file**, and compare GPS positions, published velocities, and recovered paths. Export any trajectory row as CSV (a zero in `use_to_next` marks where interpolation must stop).
 
 The browser reader supports unmodified releases of missions 1–5, 8–16, and 28–45 and verifies the full SHA-256 digest via Web Crypto before reading any scientific array.
 
@@ -78,7 +78,7 @@ Prepared by Tomás Correia (Delft University of Technology, [ORCID 0009-0002-405
 
 ## Sources and credit
 
-DUNEX measurements by E. J. Rainville, J. Thomson, M. Moulton, and M. Derakhti, *Earth System Science Data* **15** (2023), 5135–5151 ([`doi:10.5194/essd-15-5135-2023`](https://doi.org/10.5194/essd-15-5135-2023)), supported by the U.S. Coastal Research Program (USCRP) and the U.S. Army Engineer Research and Development Center's Field Research Facility at Duck, North Carolina. The [Zenodo 7757991](https://doi.org/10.5281/zenodo.7757991) originals match [Dryad v2](https://doi.org/10.5061/dryad.hx3ffbgk0) in filename, size, and SHA-256. Respect the [archive conditions](https://zenodo.org/records/7757991/files/README.md) for scholarly use and attribution; no original or reconstructed measurement arrays are distributed here.
+DUNEX measurements by E. J. Rainville, J. Thomson, M. Moulton, and M. Derakhti, *Earth System Science Data* **15** (2023), 5135–5151 ([`doi:10.5194/essd-15-5135-2023`](https://doi.org/10.5194/essd-15-5135-2023)), supported by the U.S. Coastal Research Program (USCRP) and the U.S. Army Engineer Research and Development Center's Field Research Facility at Duck, North Carolina. The [Zenodo 7757991](https://zenodo.org/records/7757991) originals match [Dryad v2](https://doi.org/10.5061/dryad.hx3ffbgk0) in filename, size, and SHA-256. Respect the [archive conditions](https://zenodo.org/records/7757991/files/README.md) for scholarly use and attribution; no original or reconstructed measurement arrays are distributed here.
 
 ## License
 
